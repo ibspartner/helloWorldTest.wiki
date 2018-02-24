@@ -14,3 +14,4 @@
 <tr style="background-color:#F5ECCE"><td align="left" valign="top" bgcolor="#CEE3F6" style="border-left:medium solid blue; border-top:thin solid blue">Sie finden Ihre Arbeit gut, sind sich aber nicht sicher, ob die Prüfer Ihrer Hochschule alles richtig verstehen oder ob Sie vom Thema abweichen, ob die Struktur stimmt oder ob Sie zu viel «springen».</td>
 <td  align="left" valign="top" bgcolor="#CEE3F6" style="border-left:medium solid blue; border-top:thin solid blue">...interessiert? Dann rufen Sie an, Tel. 056 297 80 80, oder melden sich unter: <a href="mailto:info@ibspartner.ch">info@ibspartner.ch</a></td></tr>
 </table>
+<marquee direction=left scrollamount=5 scrolldelay=5 bgcolor=#0101DF><font color=#FFFF00 font face="verdana">Wir lektorieren, prüfen, kontrollieren, schlagen vor, verbessern, kommentieren.</font></marquee>
