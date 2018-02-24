@@ -1,4 +1,4 @@
-# Lektorat für Studierende
+![Lektorat](Logo-Lektorat-300_250.jpg)# Lektorat für Studierende
 ## Wir lektorieren Ihre Diplomarbeit, Masterarbeit, Dissertation, Bachelor-Thesis, Studienarbeit
 …und das zu einem unschlagbaren Preis!
 <table width="600" cellpadding="15">
