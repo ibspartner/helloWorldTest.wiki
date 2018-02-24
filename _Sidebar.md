@@ -1,0 +1,1 @@
+<img src="http://www.ibspartner.ch/wp-content/uploads/2018/02/Logo-Lektorat-300.jpg" alt="Lektorat" />
