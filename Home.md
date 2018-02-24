@@ -1,9 +1,6 @@
 # Lektorat für Studierende
 ## Wir lektorieren Ihre Diplomarbeit, Masterarbeit, Dissertation, Bachelor-Thesis, Studienarbeit
 …und das zu einem unschlagbaren Preis!
-* Termin läuft davon
-* alles läuft parallel
-* keine freie Kapazität.
 <table width="600" cellpadding="15">
 <tr style="background-color:#F5ECCE"><td align="left" width="54%" valign="top" style="border-left:medium solid blue; border-top:thin solid blue">
 <ul>
